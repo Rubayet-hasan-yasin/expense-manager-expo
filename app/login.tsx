@@ -4,7 +4,6 @@ import { useThemeColor } from '@/hooks/use-theme-color';
 import GoogleLoginButton from '@/components/auth/google-login-button';
 import EmailLoginForm from '@/components/auth/email-login-form';
 
-
 const SHOW_EMAIL_LOGIN = true;
 
 export default function LoginScreen() {
